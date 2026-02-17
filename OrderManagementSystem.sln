@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OrderManagementSystem", "OrderManagementSystem\OrderManagementSystem.csproj", "{71065FCE-6B71-4D5A-A701-AE5628CDE01B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OrderManagementSystem.UnitTests", "OrderManagementSystem.UnitTests\OrderManagementSystem.UnitTests.csproj", "{BB233B43-8F26-4163-8E37-E0EC0017B1C7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{71065FCE-6B71-4D5A-A701-AE5628CDE01B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{71065FCE-6B71-4D5A-A701-AE5628CDE01B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{71065FCE-6B71-4D5A-A701-AE5628CDE01B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{71065FCE-6B71-4D5A-A701-AE5628CDE01B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BB233B43-8F26-4163-8E37-E0EC0017B1C7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BB233B43-8F26-4163-8E37-E0EC0017B1C7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BB233B43-8F26-4163-8E37-E0EC0017B1C7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BB233B43-8F26-4163-8E37-E0EC0017B1C7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
